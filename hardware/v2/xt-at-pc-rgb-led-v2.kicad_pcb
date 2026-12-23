@@ -533,6 +533,22 @@
     )
   )
 
+  (footprint "" (layer "F.Cu")
+    (tstamp 5e09956e-35a1-4a44-ac11-6fd8b2a5dc24)
+    (at 137.45 131.949999)
+    (attr board_only exclude_from_pos_files exclude_from_bom)
+    (fp_text reference "SERIAL" (at 0 0) (layer "F.SilkS") hide
+        (effects (font (size 1.27 1.27) (thickness 0.15)))
+      (tstamp a250f38e-7f0e-4329-89ca-de42260b057c)
+    )
+    (fp_text value "JLC 2D barcode&Number 5x5" (at 0 0) (layer "F.SilkS") hide
+        (effects (font (size 1.27 1.27) (thickness 0.15)))
+      (tstamp 25c50dc6-1e82-4809-a89d-cb673619e766)
+    )
+    (fp_rect (start -2.5 -2.5) (end 2.5 2.5)
+      (stroke (width 0) (type default)) (fill solid) (layer "F.SilkS") (tstamp 8f0df34f-a1ad-435b-b377-f3c4002feeb6))
+  )
+
   (footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (layer "F.Cu")
     (tstamp 691c1601-8aac-4f71-aee6-db13fbbc5307)
     (at 124.765 105.799999 -90)
